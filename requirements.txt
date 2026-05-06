@@ -52,7 +52,7 @@ six==1.16.0
 SpeechRecognition==3.10.0
 sqlparse==0.4.4
 tornado==6.4
-Twisted==23.10.0
+Twisted==26.4.0rc2
 txaio==23.1.1
 typing_extensions==4.8.0
 tzdata==2023.3
